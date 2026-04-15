@@ -205,8 +205,8 @@ Ensure the backend API is running and integrated with this frontend.
 ---
 ## Contact
 
-- **Email**: [kotakalagopika@gmail.com]
-- **GitHub**: [https://github.com/gopika04-saru]
+- **Email**: [oletiteja199@gmail.com]
+- **GitHub**: [https://github.com/tejaoleti199/movie_review_system]
 
 ---
 
